@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="个人摄影作品集，记录旅行、城市与日常中的光。"
+    />
+    <meta name="theme-color" content="#f7f8f6" />
+    <title>南淮花酱 — 用镜头留住生活</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="回到首页">
+        <span class="wordmark-mark">HS</span>
+        <span>PHOTOGRAPHY</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#work">作品</a>
+        <button class="nav-contact" id="contact-trigger" type="button" aria-haspopup="dialog" aria-controls="contact-dialog">
+          联系 <span aria-hidden="true">↗</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <div class="identity">
+            <img
+              class="avatar"
+              src="https://i.postimg.cc/mrygSDDG/tou-xiang1.jpg?auto=format&fit=crop&w=180&h=180&q=70"
+              alt="头像示例，请替换为你的头像"
+            />
+            <div>
+              <p class="eyebrow">研二在读 · 用镜头留住时间</p>
+              <p class="identity-note">一边科研 / 一边偷闲</p>
+            </div>
+          </div>
+          <h1 id="intro-title">你好，我是<br /><span>南淮花酱</span></h1>
+          <p class="intro-description">
+            闲暇之余用镜头收集路上的微光，也记录平凡日子里稍纵即逝的瞬间。这里是我的影像日记。
+          </p>
+          <a class="text-link" href="#work">我的摄影作品 <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <figure class="cover-photo">
+          <img
+            src="https://i.postimg.cc/Kj03xhsJ/164A1647.jpg?auto=format&fit=crop&w=1500&q=70"
+            alt="摄像本人"
+            fetchpriority="high"
+          />
+          <figcaption><span>ME ME ME</span><span>定格生活 · 2026</span></figcaption>
+        </figure>
+        <span class="intro-index" aria-hidden="true">南淮花酱</span>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">一些话</h2>
+        </div>
+        <div class="about-content">
+          <p class="about-statement">慢一点，<br />才能看见更多。</p>
+          <div class="about-details">
+            <p>
+              读研以后看似时间多了，心却像被什么轻轻拽着，总落不到该落的地方，事情一件件叠着，心也慢慢钝了。那就出门走走吧，以快门定格时间，在心中存下光影，那些平凡的日常也许就是连续发生的奇迹。
+            </p>
+            <dl class="profile-facts">
+              <div><dt>所在地</dt><dd>北京 · 海淀</dd></div>
+              <div><dt>创作方向</dt><dd>街头 · 旅行 · 日常</dd></div>
+              <div><dt>使用器材</dt><dd>FUJIFILM XS-20</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section-shell" id="work" aria-labelledby="work-title">
+        <div class="work-heading">
+          <div class="section-heading">
+            <p class="eyebrow">SELECTED PHOTOGRAPHS · 2026</p>
+            <h2 id="work-title">沿途拾光</h2>
+          </div>
+          <p class="work-count"><span id="work-count"></span> 张精选</p>
+        </div>
+        <div class="gallery" id="gallery" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#top">
+        <span class="wordmark-mark">HS</span>
+        <span>PHOTOGRAPHY</span>
+      </a>
+      <p>用影像记下，曾经在场。</p>
+      <button class="footer-contact" id="footer-contact-trigger" type="button" aria-haspopup="dialog" aria-controls="contact-dialog">
+        huangsheng@bupt.edu.cn <span aria-hidden="true">↗</span>
+      </button>
+    </footer>
+
+    <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+      <div class="contact-dialog-heading">
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2 id="contact-title">联系我</h2>
+        </div>
+        <button class="contact-close" type="button" aria-label="关闭联系窗口" title="关闭">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+        </button>
+      </div>
+      <p class="contact-email">huangsheng@bupt.edu.cn</p>
+    </dialog>
+
+    <dialog class="lightbox" id="lightbox" aria-label="照片预览">
+      <div class="lightbox-toolbar">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <div class="lightbox-actions">
+          <a class="icon-button download-button" id="download-link" href="#" download aria-label="下载原图" title="下载原图">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" /></svg>
+          </a>
+          <button class="icon-button close-button" type="button" aria-label="关闭预览" title="关闭">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+          </button>
+        </div>
+      </div>
+      <button class="lightbox-arrow lightbox-previous" type="button" aria-label="上一张" title="上一张">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+      </button>
+      <img class="lightbox-image" id="lightbox-image" alt="" />
+      <button class="lightbox-arrow lightbox-next" type="button" aria-label="下一张" title="下一张">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+      </button>
+      <p class="download-note" id="download-note" role="status"></p>
+    </dialog>
+  </body>
+</html>
